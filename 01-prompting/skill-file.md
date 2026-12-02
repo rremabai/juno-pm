@@ -16,7 +16,7 @@
 
 ## Constraints
 
-*Dont add additional data by yourself, always pull data from the original incident. if data is not found, ask for missing details. You may read the supplied records, analyze them, and prepare drafts. Dont change a record or send a message, show the exact proposed change or message and wait for explicit human approval to change the priorities and rank them*
+*Dont add additional data by yourself, always pull data from the original incident. if data is not found, ask for missing details. You may read the supplied records, analyze them, and prepare drafts. Dont change a record or send a message, show the exact proposed change or message and wait for explicit human approval to change the priorities and rank them. Dont connect with any customer based on data you have from the incidents. Dont publish anything without approval.*
 
 \---
 
