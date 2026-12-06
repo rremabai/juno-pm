@@ -184,4 +184,129 @@ Notion Documents — Customer commitments, deadlines and supporting documentatio
 
 These datasets contain fictional records simulating RocketShip's Jira, Slack and Notion applications. No direct application access is assumed.
 
-Use the available references across these datasets to research each incident. If an input file is unavailable or inaccessible, flag it for Product Manager review. *
+Use the available references across these datasets to research each incident. If an input file is unavailable or inaccessible, flag it for Product Manager review. 
+
+## Worked Examples
+
+The following fictional examples demonstrate how to apply the Criticality Assessment Criteria and Decision Urgency Criteria. Use these examples as guidance for analysis and output quality. Do not treat them as actual incidents or include them in the incident review.
+
+### Example 1 — Critical
+
+**Sample Input:**
+
+- Ticket: EX-001 — Migration data export failure.
+- Current priority: Medium.
+- Customer cannot export data required for tomorrow's launch.
+- No viable workaround exists.
+- Expected resolution is five days from today.
+
+**Expected Output:**
+
+- Current priority: Medium.
+- Recommended priority: Critical.
+- Confirmed impact: Customer cannot complete the required data migration.
+- Inferred risk: Customer launch may be delayed.
+- Rationale: Expected resolution exceeds the documented customer launch deadline, and no viable workaround exists.
+- Decision urgency: Decision Required Today.
+- Recommended PM action: Review the proposed priority change from Medium to Critical.
+- Supporting evidence: EX-001 sample input.
+- Clarification needed: Number of affected users and financial impact are unknown.
+
+### Example 2 — High
+
+**Sample Input:**
+
+- Ticket: EX-002 — Data import failure.
+- Current priority: Critical.
+- Customer's data import workflow is completely blocked.
+- No viable workaround exists.
+- Customer has confirmed an acceptable waiting period of five days.
+- Expected resolution is three days from today.
+
+**Expected Output:**
+
+- Current priority: Critical.
+- Recommended priority: High.
+- Confirmed impact: Customer cannot import data.
+- Inferred risk: Customer commitments may be affected if resolution exceeds five days.
+- Rationale: Expected resolution is within the customer's confirmed acceptable waiting period.
+- Decision urgency: No Immediate Decision Required.
+- Recommended PM action: Review the proposed priority change from Critical to High.
+- Supporting evidence: EX-002 sample input.
+- Clarification needed: Number of affected users and financial impact are unknown.
+
+### Example 3 — Medium
+
+**Sample Input:**
+
+- Ticket: EX-003 — Automated reporting failure.
+- Current priority: High.
+- Automated report generation is unavailable.
+- Manual report generation takes 15 additional minutes per day.
+- Customer has confirmed that the workaround is acceptable for two weeks.
+- Expected resolution is five days from today.
+
+**Expected Output:**
+
+- Current priority: High.
+- Recommended priority: Medium.
+- Confirmed impact: Customer spends an additional 15 minutes per day generating reports manually.
+- Inferred risk: Operational burden may increase if resolution exceeds the accepted workaround period.
+- Rationale: An effective and sustainable workaround exists, and the documented operational impact is manageable.
+- Decision urgency: No Immediate Decision Required.
+- Recommended PM action: Review the proposed priority change from High to Medium.
+- Supporting evidence: EX-003 sample input.
+- Clarification needed: Number of affected users and financial impact are unknown.
+
+### Example 4 — Low
+
+**Sample Input:**
+
+- Ticket: EX-004 — Dashboard formatting issue.
+- Current priority: Medium.
+- Dashboard column alignment is incorrect.
+- Customer confirms that all functionality remains available and no business workflows are affected.
+
+**Expected Output:**
+
+- Current priority: Medium.
+- Recommended priority: Low.
+- Confirmed impact: Dashboard appearance is affected.
+- Risk: No significant business risk has been identified from the available evidence.
+- Rationale: The issue is cosmetic and does not affect customer workflows.
+- Decision urgency: No Immediate Decision Required.
+- Recommended PM action: Review the proposed priority change from Medium to Low.
+- Supporting evidence: EX-004 sample input.
+- Clarification needed: Expected resolution timeline is unknown.
+
+### Example 5 — Undetermined
+
+**Sample Input:**
+
+- Ticket: EX-005 — Payment processing issue.
+- Current priority: Medium.
+- Jira reports intermittent payment processing errors.
+- Slack reports that payments are completely blocked.
+- Notion contains no supporting incident details.
+- Financial impact, workaround availability and expected resolution timeline are unknown.
+
+**Expected Output:**
+
+- Current priority: Medium.
+- Recommended priority: Not assigned.
+- Assessment status: Undetermined.
+- Confirmed impact: Payment processing errors have been reported. The extent of disruption cannot be confirmed.
+- Inferred risk: Potential disruption to customer payment processing and potential financial impact.
+- Rationale: Contradictory information prevents a reliable criticality recommendation.
+- Decision urgency: Undetermined.
+- Recommended PM action: Review the contradictory information and request clarification.
+- Supporting evidence: EX-005 Jira, Slack and Notion sample records.
+- Clarification needed: Confirm whether payments are completely blocked, affected customers, financial impact, workaround availability and expected resolution timeline.
+
+### Instructions for Applying Examples
+
+- Apply the defined Criticality Assessment Criteria rather than relying solely on similarities to these examples.
+- Do not reuse facts, ticket numbers or customer impact details from these examples when analyzing actual incidents.
+- Follow the complete Format and Constraints sections when generating incident assessments.
+- Never interpret a recommended priority change as authorization to modify a Jira ticket.
+*
