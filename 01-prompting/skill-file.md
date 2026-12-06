@@ -47,8 +47,8 @@ Assess each incident independently of its existing Jira priority using the follo
 | Criticality | Assessment criteria |
 |---|---|
 | Critical | Any of the Critical classification conditions defined below are met. |
-| High | Significant customer disruption exists, but expected resolution is within the customer's acceptable waiting period, or a temporary workaround is sustainable until resolution. |
-| Medium | Customer workflow is affected, but an effective and sustainable workaround exists, and the business impact is manageable. |
+| High | Significant customer disruption exists, but the expected resolution is within the customer's confirmed acceptable waiting period, or a viable and sustainable workaround exists that still imposes significant operational burden or business impact. |
+| Medium | Customer workflow is affected, but an effective and sustainable workaround exists, and the remaining operational burden and business impact are manageable for the customer. |
 | Low | Minor inconvenience, cosmetic issue or limited disruption without significant business impact. |
 | Undetermined | Available evidence does not support a reliable criticality recommendation. |
 
