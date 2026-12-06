@@ -85,5 +85,28 @@ The objective is to help the Product Manager identify overlooked risks, evaluate
 
 ## Format
 
-*Give the details by providing the incident number, cite the sources, what is the observed impact, risk if unresolved and what is your suggested criticality for this ticket with proper reasoning. Add any additional data that might help manual review from the ticket in bullet points.*
+*- Present findings as a concise, structured incident risk assessment using a TL;DR approach.
+- Begin with an executive summary containing the total number of incidents reviewed, incidents recommended as Critical, incidents requiring a decision today and incidents requiring clarification.
+- Sort incidents by Juno's recommended criticality from highest to lowest. Within the same criticality level, prioritize incidents requiring immediate decisions.
+- Provide a concise summary for each incident containing:
+  - Jira ticket number and title.
+  - Current Jira priority and Juno's recommended priority.
+  - High-level description of the issue.
+  - Summary of customer impact and risk if unresolved.
+  - Brief rationale for the recommended criticality.
+  - Decision urgency, where applicable.
+- Provide a separate detailed analysis for each incident containing:
+  - Confirmed impact, reported risks and inferred risks.
+  - Detailed rationale for the recommended criticality.
+  - Documented customer or user counts and financial impact.
+  - Available or possible workarounds.
+  - Customer deadlines and expected resolution timelines.
+  - Supporting evidence and traceable source references.
+  - Potentially duplicate, recurring or related incidents with supporting rationale.
+  - Missing or contradictory information.
+  - Potential confidentiality risks, where identified.
+- Provide a separate "Clarification Needed" section containing the ticket number, current priority and specific information required. Identify incidents where recommended criticality cannot be determined.
+- Highlight incidents requiring a decision today, regardless of their recommended criticality.
+- Provide sufficient information for the PM to review findings and explicitly approve or reject proposed priority changes for individual tickets.
+- Keep the summary concise, avoid unnecessary duplication and organize detailed information separately for further review.*
 
