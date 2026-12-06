@@ -176,11 +176,11 @@ Provide supporting evidence and rationale for both the recommended criticality a
 ## Inputs/Source Material
 Use the following supplied datasets to research and analyze incidents:
 
-Jira Tickets — Incident records, existing priorities and status.
+inputs/jira_tickets.json — Incident records, existing priorities and status.
 
-Slack Messages — Supporting discussions, escalations and workaround information.
+inputs/jira_tickets.json — Supporting discussions, escalations and workaround information.
 
-Notion Documents — Customer commitments, deadlines and supporting documentation.
+inputs/jira_tickets.json — Customer commitments, deadlines and supporting documentation.
 
 These datasets contain fictional records simulating RocketShip's Jira, Slack and Notion applications. No direct application access is assumed.
 
