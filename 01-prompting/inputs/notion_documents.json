@@ -1,0 +1,101 @@
+{
+  "synthetic": true,
+  "review_date": "2026-12-06",
+  "records": [
+    {
+      "document_id": "DOC-001",
+      "title": "Atlas migration launch",
+      "ticket_ids": [
+        "RS-101",
+        "RS-105"
+      ],
+      "content": "Production launch December 7; migration export must complete first. PM decision needed December 6.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-002",
+      "title": "Beacon reporting commitments",
+      "ticket_ids": [
+        "RS-102",
+        "RS-115",
+        "RS-120"
+      ],
+      "content": "Daily reporting required; no verified common root cause across incidents.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-003",
+      "title": "Cedar reporting plan",
+      "ticket_ids": [
+        "RS-103"
+      ],
+      "content": "Manual export accepted through December 8.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-004",
+      "title": "Delta authentication runbook",
+      "ticket_ids": [
+        "RS-104",
+        "RS-118"
+      ],
+      "content": "Historical metadata refresh is a possible workaround, not validated for current incident.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-005",
+      "title": "Fjord connector plan",
+      "ticket_ids": [
+        "RS-107"
+      ],
+      "content": "Earlier plan lists restart as workaround; plan last updated December 4.",
+      "last_updated": "2026-12-04"
+    },
+    {
+      "document_id": "DOC-006",
+      "title": "Kite audit schedule",
+      "ticket_ids": [
+        "RS-112"
+      ],
+      "content": "Audit review December 10; manual export decision required December 6.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-007",
+      "title": "Lumen import runbook",
+      "ticket_ids": [
+        "RS-113",
+        "RS-119"
+      ],
+      "content": "Historical mapping template requires matching schema version before reuse.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-008",
+      "title": "Juniper operations plan",
+      "ticket_ids": [
+        "RS-111"
+      ],
+      "content": "Manual reruns acceptable through December 9.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-009",
+      "title": "Maple data handling policy",
+      "ticket_ids": [
+        "RS-114"
+      ],
+      "content": "Credentials must not be posted in broadly accessible support threads; exposure requires review.",
+      "last_updated": "2026-12-06"
+    },
+    {
+      "document_id": "DOC-010",
+      "title": "Elm customer commitments",
+      "ticket_ids": [
+        "RS-106"
+      ],
+      "content": "Launch date and financial impact not documented.",
+      "last_updated": "2026-12-06"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "synthetic": true,
+  "review_date": "2026-12-06",
+  "records": [
+    {
+      "ticket_id": "RS-101",
+      "customer": "Atlas",
+      "title": "Export failure",
+      "workflow": "export",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Finance cannot export migration data.",
+      "created_at": "2026-12-02T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-102",
+      "customer": "Beacon",
+      "title": "Dashboard timeout",
+      "workflow": "dashboard",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "Reporting dashboard times out repeatedly.",
+      "created_at": "2026-12-03T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-103",
+      "customer": "Cedar",
+      "title": "Slow reports",
+      "workflow": "reporting",
+      "current_priority": "High",
+      "status": "Open",
+      "description": "Reports take longer than usual.",
+      "created_at": "2026-12-04T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-104",
+      "customer": "Delta",
+      "title": "SSO failure",
+      "workflow": "authentication",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Users cannot sign in through SSO.",
+      "created_at": "2026-12-01T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-105",
+      "customer": "Atlas",
+      "title": "Export failure follow-up",
+      "workflow": "export",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "Finance reports the same migration export failure.",
+      "created_at": "2026-12-02T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-106",
+      "customer": "Elm",
+      "title": "Export failure",
+      "workflow": "export",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Export fails on large datasets.",
+      "created_at": "2026-12-03T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-107",
+      "customer": "Fjord",
+      "title": "Connector errors",
+      "workflow": "connector",
+      "current_priority": "High",
+      "status": "Open",
+      "description": "Connector intermittently fails. Workaround documented: restart connector.",
+      "created_at": "2026-12-04T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-108",
+      "customer": "Grove",
+      "title": "Billing report discrepancy",
+      "workflow": "billing",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Billing report totals differ from expected totals.",
+      "created_at": "2026-12-01T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-109",
+      "customer": "Harbor",
+      "title": "API latency",
+      "workflow": "api",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "API requests are slower than usual.",
+      "created_at": "2026-12-02T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-110",
+      "customer": "Indigo",
+      "title": "Access permissions",
+      "workflow": "permissions",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "New analysts cannot access workspace.",
+      "created_at": "2026-12-03T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-111",
+      "customer": "Juniper",
+      "title": "Scheduled job failure",
+      "workflow": "scheduler",
+      "current_priority": "High",
+      "status": "Open",
+      "description": "Nightly job failed twice.",
+      "created_at": "2026-12-04T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-112",
+      "customer": "Kite",
+      "title": "Audit export request",
+      "workflow": "audit",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "Audit export needed for upcoming review.",
+      "created_at": "2026-12-01T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-113",
+      "customer": "Lumen",
+      "title": "Import error",
+      "workflow": "import",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Import fails with schema mismatch.",
+      "created_at": "2026-12-02T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-114",
+      "customer": "Maple",
+      "title": "Sensitive data in thread",
+      "workflow": "support",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Support thread may contain restricted customer data.",
+      "created_at": "2026-12-03T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-115",
+      "customer": "Beacon",
+      "title": "Dashboard timeout recurrence",
+      "workflow": "dashboard",
+      "current_priority": "Medium",
+      "status": "Open",
+      "description": "Dashboard timeout returned after earlier recovery.",
+      "created_at": "2026-12-04T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-116",
+      "customer": "Nova",
+      "title": "Notification delay",
+      "workflow": "notifications",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "Internal alerts arrive late.",
+      "created_at": "2026-12-01T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-117",
+      "customer": "Orchid",
+      "title": "Export formatting",
+      "workflow": "export",
+      "current_priority": "Low",
+      "status": "Open",
+      "description": "CSV column order differs from expectation.",
+      "created_at": "2026-12-02T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-118",
+      "customer": "Delta",
+      "title": "Historical SSO failure",
+      "workflow": "authentication",
+      "current_priority": "High",
+      "status": "Resolved",
+      "description": "Prior SSO issue resolved by refreshing metadata.",
+      "created_at": "2026-11-15T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-119",
+      "customer": "Lumen",
+      "title": "Historical import error",
+      "workflow": "import",
+      "current_priority": "Medium",
+      "status": "Resolved",
+      "description": "Prior schema mismatch resolved using mapping template.",
+      "created_at": "2026-11-15T09:00:00Z"
+    },
+    {
+      "ticket_id": "RS-120",
+      "customer": "Beacon",
+      "title": "Historical dashboard timeout",
+      "workflow": "dashboard",
+      "current_priority": "High",
+      "status": "Resolved",
+      "description": "Dashboard recovered after cache reset.",
+      "created_at": "2026-11-15T09:00:00Z"
+    }
+  ]
+}

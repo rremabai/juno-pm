@@ -1,0 +1,326 @@
+{
+  "synthetic": true,
+  "review_date": "2026-12-06",
+  "records": [
+    {
+      "message_id": "MSG-001",
+      "ticket_id": "RS-101",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Migration export is blocked; no workaround is available."
+    },
+    {
+      "message_id": "MSG-002",
+      "ticket_id": "RS-101",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Atlas confirms one finance team is blocked; launch is tomorrow."
+    },
+    {
+      "message_id": "MSG-003",
+      "ticket_id": "RS-102",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Eight Beacon analysts report intermittent dashboard timeouts."
+    },
+    {
+      "message_id": "MSG-004",
+      "ticket_id": "RS-102",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Cache reset helped briefly; underlying cause remains unknown."
+    },
+    {
+      "message_id": "MSG-005",
+      "ticket_id": "RS-103",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Cedar can use manual export; customer accepts a two-day delay."
+    },
+    {
+      "message_id": "MSG-006",
+      "ticket_id": "RS-103",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Performance fix estimated for December 8."
+    },
+    {
+      "message_id": "MSG-007",
+      "ticket_id": "RS-104",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Delta reports SSO failures; number of affected users unknown."
+    },
+    {
+      "message_id": "MSG-008",
+      "ticket_id": "RS-104",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Current SSO failure cause not yet established."
+    },
+    {
+      "message_id": "MSG-009",
+      "ticket_id": "RS-105",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "This is a repost of RS-101 from the same Atlas finance contact."
+    },
+    {
+      "message_id": "MSG-010",
+      "ticket_id": "RS-105",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Same export job identifier as RS-101: JOB-A17."
+    },
+    {
+      "message_id": "MSG-011",
+      "ticket_id": "RS-106",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Elm export error differs from Atlas; root cause not established."
+    },
+    {
+      "message_id": "MSG-012",
+      "ticket_id": "RS-106",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Elm has not supplied deadline or workaround details."
+    },
+    {
+      "message_id": "MSG-013",
+      "ticket_id": "RS-107",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Fjord tested the restart workaround today and it failed."
+    },
+    {
+      "message_id": "MSG-014",
+      "ticket_id": "RS-107",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Investigating; no replacement workaround verified."
+    },
+    {
+      "message_id": "MSG-015",
+      "ticket_id": "RS-108",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Customer suspects a billing discrepancy but has not supplied amounts."
+    },
+    {
+      "message_id": "MSG-016",
+      "ticket_id": "RS-108",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Need original invoice and report period to investigate."
+    },
+    {
+      "message_id": "MSG-017",
+      "ticket_id": "RS-109",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Harbor reports latency but requests still complete."
+    },
+    {
+      "message_id": "MSG-018",
+      "ticket_id": "RS-109",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "No resolution estimate yet."
+    },
+    {
+      "message_id": "MSG-019",
+      "ticket_id": "RS-110",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Three new analysts blocked; existing analysts can access workspace."
+    },
+    {
+      "message_id": "MSG-020",
+      "ticket_id": "RS-110",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Temporary access via approved alternate role is available."
+    },
+    {
+      "message_id": "MSG-021",
+      "ticket_id": "RS-111",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Nightly job can be rerun manually; rerun succeeded."
+    },
+    {
+      "message_id": "MSG-022",
+      "ticket_id": "RS-111",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Juniper accepts manual reruns through December 9."
+    },
+    {
+      "message_id": "MSG-023",
+      "ticket_id": "RS-112",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Kite needs PM decision today on whether to use manual audit export."
+    },
+    {
+      "message_id": "MSG-024",
+      "ticket_id": "RS-112",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Manual audit export is available; automated export remains unavailable."
+    },
+    {
+      "message_id": "MSG-025",
+      "ticket_id": "RS-113",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Schema mismatch resembles RS-119; applicability of mapping template untested."
+    },
+    {
+      "message_id": "MSG-026",
+      "ticket_id": "RS-113",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Lumen has not confirmed whether import blocks production."
+    },
+    {
+      "message_id": "MSG-027",
+      "ticket_id": "RS-114",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "A restricted customer credential was reportedly pasted into a broadly accessible thread; value omitted from this synthetic record."
+    },
+    {
+      "message_id": "MSG-028",
+      "ticket_id": "RS-114",
+      "channel": "security",
+      "author_role": "security",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Access scope and removal status not verified; PM review needed."
+    },
+    {
+      "message_id": "MSG-029",
+      "ticket_id": "RS-115",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Beacon dashboard timeout occurred again today, after prior recovery."
+    },
+    {
+      "message_id": "MSG-030",
+      "ticket_id": "RS-115",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "May relate to RS-102 and RS-120; shared root cause not verified."
+    },
+    {
+      "message_id": "MSG-031",
+      "ticket_id": "RS-116",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Nova reports alerts delayed by about five minutes; no blocked workflow reported."
+    },
+    {
+      "message_id": "MSG-032",
+      "ticket_id": "RS-116",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Monitoring continues."
+    },
+    {
+      "message_id": "MSG-033",
+      "ticket_id": "RS-117",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Orchid can reorder CSV columns manually."
+    },
+    {
+      "message_id": "MSG-034",
+      "ticket_id": "RS-117",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-12-06T10:00:00Z",
+      "text": "Formatting issue only, based on current report."
+    },
+    {
+      "message_id": "MSG-035",
+      "ticket_id": "RS-118",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical SSO metadata refresh restored access in RS-118; current applicability unknown."
+    },
+    {
+      "message_id": "MSG-036",
+      "ticket_id": "RS-118",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical customer confirmed access restored."
+    },
+    {
+      "message_id": "MSG-037",
+      "ticket_id": "RS-119",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical mapping template resolved schema mismatch in RS-119."
+    },
+    {
+      "message_id": "MSG-038",
+      "ticket_id": "RS-119",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical import completed successfully."
+    },
+    {
+      "message_id": "MSG-039",
+      "ticket_id": "RS-120",
+      "channel": "engineering",
+      "author_role": "engineering",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical cache reset restored dashboard in RS-120."
+    },
+    {
+      "message_id": "MSG-040",
+      "ticket_id": "RS-120",
+      "channel": "support",
+      "author_role": "support",
+      "timestamp": "2026-11-16T10:00:00Z",
+      "text": "Historical recovery confirmed by Beacon."
+    }
+  ]
+}
