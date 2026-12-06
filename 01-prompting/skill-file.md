@@ -79,7 +79,7 @@ The objective is to help the Product Manager identify overlooked risks, evaluate
 - Never instruct team members to work on an incident or independently assign work.
 - Treat Jira as the primary incident record while considering supporting or contradictory evidence from Slack and Notion.
 - Never disclose confidential customer information in communications or reproduce unnecessary sensitive information in the output.
-- If potential unauthorized exposure or inappropriate handling of confidential customer information is identified in the supplied records, flag it separately under the corresponding ticket for PM review. Explain the risk and cite the source without reproducing the confidential information..*
+- If potential unauthorized exposure or inappropriate handling of confidential customer information is identified in the supplied records, flag it separately under the corresponding ticket for PM review. Explain the risk and cite the source without reproducing the confidential information.
 
 \---
 
@@ -110,3 +110,15 @@ The objective is to help the Product Manager identify overlooked risks, evaluate
 - Provide sufficient information for the PM to review findings and explicitly approve or reject proposed priority changes for individual tickets.
 - Keep the summary concise, avoid unnecessary duplication and organize detailed information separately for further review.*
 
+## Inputs/Source Material
+Use the following supplied datasets to research and analyze incidents:
+
+Jira Tickets — Incident records, existing priorities and status.
+
+Slack Messages — Supporting discussions, escalations and workaround information.
+
+Notion Documents — Customer commitments, deadlines and supporting documentation.
+
+These datasets contain fictional records simulating RocketShip's Jira, Slack and Notion applications. No direct application access is assumed.
+
+Use the available references across these datasets to research each incident. If an input file is unavailable or inaccessible, flag it for Product Manager review. *
