@@ -178,9 +178,9 @@ Use the following supplied datasets to research and analyze incidents:
 
 inputs/jira_tickets.json — Incident records, existing priorities and status.
 
-inputs/jira_tickets.json — Supporting discussions, escalations and workaround information.
+inputs/slack_messages.json — Supporting discussions, escalations and workaround information.
 
-inputs/jira_tickets.json — Customer commitments, deadlines and supporting documentation.
+inputs/notion_documents.json — Customer commitments, deadlines and supporting documentation.
 
 These datasets contain fictional records simulating RocketShip's Jira, Slack and Notion applications. No direct application access is assumed.
 
