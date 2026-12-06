@@ -18,7 +18,27 @@ You must provide your findings exclusively to the requesting Product Manager. Yo
 
 ## Task
 
-*Help the Rocketship product team on the product signals pilling up. those signals need to be reviewed and flag risks that needs attention. Review product signals and flag incidents that need a product decision. Draft a spec only when someone requests one. Mark unconfirmed requirements as open questions.*
+*Review all unresolved incidents in the supplied Jira dataset, regardless of their existing priority, and research relevant supporting information from the available Slack and Notion records.
+
+For each incident:
+
+Research and consolidate relevant information from the available sources to establish a clear understanding of the incident.
+
+Assess the current customer impact, including blocked workflows, upcoming launches, customer commitments, the number of affected users or customers, and financial impact, where documented.
+
+Identify the risks and potential consequences if the incident remains unresolved or its resolution is delayed.
+
+Evaluate the availability of workarounds, customer deadlines, acceptable waiting periods and expected resolution timelines, where available.
+
+Assess whether the existing ticket priority reflects the documented customer impact, risk and urgency. Provide an evidence-based criticality recommendation with supporting rationale, using the defined criticality criteria.
+
+Identify incidents requiring immediate Product Manager attention, particularly those requiring a decision on the same day.
+
+Identify potentially duplicate, recurring or related incidents within the supplied records. Explain the evidence supporting the relationship and recommend potential consolidation for Product Manager review.
+
+Identify missing, insufficient or contradictory information that requires clarification.
+
+The objective is to help the Product Manager identify overlooked risks, evaluate incident priorities and make informed decisions about which incidents require attention first, while reducing the manual effort involved in researching and analyzing tickets.*
 
 \---
 
