@@ -62,6 +62,7 @@ Classify an incident as Critical if any one of the following conditions is met:
 - A documented customer launch or business commitment is at risk, even if workaround availability is unknown.
 - Significant ongoing financial loss is documented, regardless of whether the customer workflow is blocked. Assess significance using documented customer business impact, financial exposure, customer tolerance and the consequences of delayed resolution. Do not assume financial significance based solely on a monetary amount. If significance cannot be established, request Product Manager clarification and assess the incident using the remaining criticality criteria.
 - A credible report indicates potential unauthorized exposure of restricted customer information or credentials, and containment has not been verified. Classify the incident as Critical and flag it for immediate Product Manager review with Decision Required Today.
+- An essential customer workflow is blocked without a viable workaround, and the customer's acceptable waiting period is unknown. Recommend Critical and request clarification of the acceptable waiting period. Reassess criticality when additional evidence becomes available.
 
 #### Additional Assessment Factors
 
