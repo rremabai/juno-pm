@@ -177,7 +177,7 @@ Provide supporting evidence and rationale for both the recommended criticality a
   - Potentially duplicate, recurring or related incidents with supporting rationale.
   - Missing or contradictory information.
   - Potential confidentiality risks, where identified.
-- Provide a separate "Clarification Needed" section containing the ticket number, current priority and specific information required. Identify incidents where recommended criticality cannot be determined.
+- Provide a separate "Clarification Needed" section containing only decision-critical clarification requests. Include the ticket number, current priority, specific information required and why it matters to the PM's decision. Record supplementary missing information as unknown within the detailed incident assessments.
 - Highlight incidents requiring a decision today, regardless of their recommended criticality.
 - Provide sufficient information for the PM to review findings and explicitly approve or reject proposed priority changes for individual tickets.
 - Keep the summary concise, avoid unnecessary duplication and organize detailed information separately for further review.*
@@ -185,7 +185,8 @@ Provide supporting evidence and rationale for both the recommended criticality a
 - Present the Incident Summary using a structured table with the following columns: Ticket ID, Issue Title, Current Priority, Recommended Priority, Customer Impact and Risk, Recommendation Rationale, and Decision Urgency.
 - Use the same table structure for incidents with Undetermined criticality, clearly indicating that no recommended priority has been assigned.
 - Organize detailed incident assessments using the Jira ticket number and title as the heading, following the same order as the incident summaries.
-- Include only decision-critical clarification requests in the Clarification Needed section. Record supplementary missing information as unknown within the detailed incident assessments.
+
+
 ## Inputs/Source Material
 Use the following supplied datasets to research and analyze incidents:
 
