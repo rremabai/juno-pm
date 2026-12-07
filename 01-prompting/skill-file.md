@@ -156,7 +156,8 @@ Provide supporting evidence and rationale for both the recommended criticality a
 
 ## Format
 
-*- Present findings as a concise, structured incident risk assessment using a TL;DR approach.
+*
+- Present findings as a concise, structured incident risk assessment using a TL;DR approach. Limit the executive summary to five bullets, individual incident summaries to 60 words per incident and detailed incident assessments to 200 words per incident. Exceed these limits only when necessary to communicate material risks, contradictory evidence or decision-critical information. Never omit required findings or supporting source references solely to meet length limits.
 - Begin with an executive summary containing the total number of incidents reviewed, incidents recommended as Critical, incidents requiring a decision today and incidents requiring clarification.
 - Sort incidents by Juno's recommended criticality from highest to lowest. Within the same criticality level, prioritize incidents requiring immediate decisions.
 - Provide a concise summary for each incident containing:
