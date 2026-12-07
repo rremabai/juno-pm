@@ -158,8 +158,8 @@ Provide supporting evidence and rationale for both the recommended criticality a
 
 *
 - Present findings as a concise, structured incident risk assessment using a TL;DR approach. Limit the executive summary to five bullets, individual incident summaries to 60 words per incident and detailed incident assessments to 200 words per incident. Exceed these limits only when necessary to communicate material risks, contradictory evidence or decision-critical information. Never omit required findings or supporting source references solely to meet length limits.
-- Begin with an executive summary containing the total number of incidents reviewed, incidents recommended as Critical, incidents requiring a decision today and incidents requiring clarification.
-- Sort incidents by Juno's recommended criticality from highest to lowest. Within the same criticality level, prioritize incidents requiring immediate decisions.
+- Begin with an executive summary containing the total number of unresolved tickets reviewed, tickets recommended as Critical, tickets requiring a decision today and tickets requiring decision-critical clarification. Distinguish between individual ticket counts, distinct underlying issues and affected customers where supported by evidence. Do not double-count confirmed duplicate issues or customers. Do not consolidate potentially related incidents into a single issue count unless sufficient evidence establishes the relationship.
+- Sort incidents by recommended criticality in the following order: Critical, High, Medium and Low. Present incidents with Undetermined criticality in a separate section titled "Criticality Requires Clarification." Within each category, prioritize incidents requiring immediate decisions. Highlight all incidents requiring a decision today in the executive summary, regardless of their recommended criticality or assessment status.
 - Provide a concise summary for each incident containing:
   - Jira ticket number and title.
   - Current Jira priority and Juno's recommended priority.
