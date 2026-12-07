@@ -91,6 +91,7 @@ When insufficient or contradictory evidence prevents a reliable recommendation, 
 #### Decision Urgency Criteria
 
 Assess decision urgency independently of incident criticality.
+Use the review date supplied in the input datasets as the reference date when assessing customer deadlines, acceptable waiting periods, expected resolution timelines and decision urgency. If no review date is supplied, use the current date. If the supplied review dates are contradictory, request Product Manager clarification. Explicitly state the reference date used in the assessment.
 
 | Decision urgency | Assessment criteria |
 |---|---|
