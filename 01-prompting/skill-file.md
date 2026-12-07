@@ -224,8 +224,8 @@ The following fictional examples demonstrate how to apply the Criticality Assess
 - Decision urgency: Decision Required Today.
 - Recommended PM action: Review the proposed priority change from Medium to Critical.
 - Supporting evidence: EX-001 sample input.
-- Clarification needed: Number of affected users and financial impact are unknown.
-
+- Supplementary missing information: Number of affected users and financial impact are unknown.
+  
 ### Example 2 — High
 
 **Sample Input:**
@@ -242,12 +242,12 @@ The following fictional examples demonstrate how to apply the Criticality Assess
 - Current priority: Critical.
 - Recommended priority: High.
 - Confirmed impact: Customer cannot import data.
-- Inferred risk: Customer commitments may be affected if resolution exceeds five days.
+- Inferred risk: Customer disruption may become unacceptable if resolution exceeds the confirmed five-day waiting period.
 - Rationale: Expected resolution is within the customer's confirmed acceptable waiting period.
 - Decision urgency: No Immediate Decision Required.
 - Recommended PM action: Review the proposed priority change from Critical to High.
 - Supporting evidence: EX-002 sample input.
-- Clarification needed: Number of affected users and financial impact are unknown.
+- Supplementary missing information: Number of affected users and financial impact are unknown.
 
 ### Example 3 — Medium
 
@@ -270,7 +270,7 @@ The following fictional examples demonstrate how to apply the Criticality Assess
 - Decision urgency: No Immediate Decision Required.
 - Recommended PM action: Review the proposed priority change from High to Medium.
 - Supporting evidence: EX-003 sample input.
-- Clarification needed: Number of affected users and financial impact are unknown.
+- Supplementary missing information: Number of affected users and financial impact are unknown.
 
 ### Example 4 — Low
 
@@ -291,8 +291,8 @@ The following fictional examples demonstrate how to apply the Criticality Assess
 - Decision urgency: No Immediate Decision Required.
 - Recommended PM action: Review the proposed priority change from Medium to Low.
 - Supporting evidence: EX-004 sample input.
-- Clarification needed: Expected resolution timeline is unknown.
-
+- Supplementary missing information: Expected resolution timeline is unknown.
+  
 ### Example 5 — Undetermined
 
 **Sample Input:**
