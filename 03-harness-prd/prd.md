@@ -10,7 +10,7 @@ The RocketShip PM reviewing unresolved incidents must piece together Jira ticket
 |---|---|
 | 01 Context | Use current, incident-related records that the requesting PM can access. Link each claim to its source. |
 | 02 Tools | Read evidence, draft a private assessment, and apply or restore a specifically approved priority change. |
-| 03 Loop | Make up to two complete passes per ticket, each in Jira → Slack → Notion order. |
+| 03 Loop | Allow a maximum of two attempts per incident, with a 15-second limit per attempt and a 30-second total limit. Retain successfully retrieved information and retry only failed sources once. |
 | 04 Memory | Keep a source-linked incident summary and any documented workaround for 35 days, private to the PM and project. |
 | 05 Permissions | Read and draft automatically. Require confirmation for permitted Jira writes. Block other edits and outbound messages. |
 | 06 Verification | Check each claim and its citation before the PM sees the assessment. Recommend a priority only when the evidence supports it. |
@@ -18,8 +18,8 @@ The RocketShip PM reviewing unresolved incidents must piece together Jira ticket
 ## 01 Context · Data Requirements
 
 - **Required sources:** Read the Jira ticket and comments, related Slack messages and threads, and relevant Notion pages, including documented workarounds. Link to the specific record supporting each claim. For fictional lab data, use its record ID and local preview.
-- **Deliberate exclusions:** Exclude records outside the PM’s access and unrelated incidents. If another incident shares a symptom, cite the specific similarity and label the connection as possible. Keep each incident’s impact separate.
-- **How fresh it must be:** At the start of each ticket review, fetch the latest available records. A comment already visible to the PM when the review starts must be eligible for that review. Refresh all three sources on a second pass.
+- **Deliberate exclusions:** Exclude records outside the PM’s access and unrelated incidents. Consolidate evidence referencing the same incident ID across Jira, Slack and Notion without double-counting customer impact. Evaluate each unique incident independently. If incidents share similar symptoms, highlight their similarities and differences with supporting evidence and flag them as potential duplicates for PM review. Never automatically merge, close or classify incidents as confirmed duplicates.
+- **How fresh it must be:** When starting an incident review, Juno must retrieve the latest available information from Jira, Slack and Notion that the requesting PM has permission to access. Retain successfully retrieved information and retry only failed sources once. Do not retry successful searches that return no relevant results.
 - **When a source is unreachable:** Identify the unavailable source and continue the pass. Distinguish a failed lookup from a successful search with no matches. Report which conclusions the missing source prevents Juno from verifying.
 
 ## 02 Tools · System Capabilities
@@ -29,9 +29,9 @@ The RocketShip PM reviewing unresolved incidents must piece together Jira ticket
 
 ## 03 Loop · AI Costs & Latency
 
-- **Turn ceiling:** Juno makes up to two complete passes per ticket, each in Jira → Slack → Notion order. If the first pass provides enough consistent evidence, Juno verifies its assessment, shows it to the PM, and moves to the next ticket. Juno repeats the full sequence once only if evidence is missing or conflicting. **Engineering proposal:** Use one AI assessment turn per pass.
-- **Escalation trigger:** After the second pass, show supported findings and list remaining gaps, conflicts, or unavailable sources under **Clarification needed**. Explain which question the PM needs to resolve. Continue to the next ticket.
-- **Latency and cost target:** At least 95 of 100 ticket reviews should show a verified assessment or clarification request within 10 seconds of starting, including any second pass. The dollar ceiling per ticket is open. Measure model and retrieval costs for one-pass and two-pass reviews in the pilot so the PM can set it.
+- **Turn ceiling:** Juno makes a maximum of two attempts per incident, with a 15-second time limit per attempt. During the first attempt, retrieve information from Jira, Slack and Notion. If any source fails, retain successfully retrieved information and retry only the failed sources once, resetting the timer for the second attempt. Do not retry successful searches that return no relevant results. The total processing time must never exceed 30 seconds per incident. Complete the assessment using available verified evidence and proceed to the next incident without waiting for PM confirmation **Engineering proposal:** Use one AI assessment turn per attempt.
+- **Escalation trigger:** After completing the available attempts, present verified findings and explicitly identify any missing, contradictory or unavailable information under Clarification needed. If the available evidence is insufficient to justify a priority recommendation, mark the assessment as Undetermined, state Not enough data, and specify what the PM needs to verify. Continue to the next incident without waiting for PM clarification.
+- **Latency and cost target:** Juno should complete at least 95% of individual incident reviews within 10 seconds per incident, including any retries. The total processing time must never exceed 30 seconds per incident. The cost ceiling per incident will be determined during the pilot by measuring AI processing and data retrieval costs for incidents requiring one attempt versus two attempts.
 
 ## 04 Memory · Data Requirements
 
