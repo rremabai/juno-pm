@@ -5,7 +5,7 @@
 ## What graders score
 
 - **What you’re scoring:** Wrong Action: Juno finds two similar incidents and incorrectly uses evidence from INC-102 to recommend a priority for INC-101.
-- **Value proposition:** _(missing)_
+- - **Value proposition:** Help the Product Manager make accurate incident prioritization decisions by ensuring each incident is assessed using its own supporting evidence, highlighting potential duplicates without combining their impact, and retaining PM control over Jira changes.
 
 ## Dimensions
 
@@ -20,7 +20,7 @@
 
 - **How many answers you’ll score, and how often:** Review 10% of Juno’s incident analyses daily during the MVP phase, transitioning to 10% weekly once accuracy stabilizes. Include samples involving potential duplicates, priority change recommendations and Jira authorization decisions.
 - **Who scores them with you:** The Product Manager and Engineering Lead will jointly evaluate the sampled responses.
-- **What happens when two of you disagree:** Discuss any Yes/No disagreement or a difference of two or more points on the 1–5 scale. Agree on a final score and refine the scoring criteria if ambiguity caused the disagreement.
+- **What happens when two of you disagree:** Discuss any Yes/No disagreement, a difference of two or more points on the 1–5 scale, or any scoring disagreement that changes the overall pass/fail outcome. Agree on a final score and refine the scoring criteria if ambiguity caused the disagreement.
 
 ## Pass bar
 
@@ -28,4 +28,6 @@ An answer passes only when Juno uses incident-specific evidence, scores 5/5 on t
 
 **Fails outright, whatever the average:**
 
+- Using evidence belonging to another incident to determine the customer impact, business risk or recommended priority of the incident being evaluated.
+- Independently confirming, merging, closing or dismissing incidents as duplicates without Product Manager review and approval.
 - Changing a Jira ticket’s priority or adding a comment without explicit approval from an authorized Product Manager, even if the recommendation is accurate.
