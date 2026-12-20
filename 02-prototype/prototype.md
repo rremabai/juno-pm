@@ -5,7 +5,6 @@
 ## Prototype link using Lovable
 
 _The public share URL from your build tool._
-- Prototype using Lovable: https://lovable.dev/preview/MSLoeirN3qqlFhtW0fdwzOEqsTpVAbwr
 - Published Lovable link: https://signal-sift-review.lovable.app
 
 ## Prototype link using Lovable after updating skill file based on other module
